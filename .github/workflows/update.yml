@@ -1,4 +1,4 @@
-ame: update-schedule
+name: update-schedule
 
 on:
   schedule:
