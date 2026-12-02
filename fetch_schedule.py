@@ -93,8 +93,7 @@ def parse_group(pdf, group):
                 continue
             lines = []
             for w in sorted(ws, key=lambda w: (round((w["y0"] + w["y1"]) / 2 / 3), w["x0"])):
-22:00
-yk = (w["y0"] + w["y1"]) / 2
+                yk = (w["y0"] + w["y1"]) / 2
                 if lines and abs(lines[-1]["y"] - yk) < 3.5:
                     lines[-1]["w"].append(w)
                 else:
